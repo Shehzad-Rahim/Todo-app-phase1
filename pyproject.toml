@@ -1,0 +1,29 @@
+[project]
+name = "cli-todo-app"
+version = "0.1.0"
+description = "CLI Todo Application - Phase I In-Memory Implementation"
+authors = [
+    {name = "Spec-Driven Development Team", email = "team@example.com"}
+]
+readme = "README.md"
+requires-python = ">=3.13"
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3.13",
+]
+
+[project.scripts]
+todo = "src.__main__:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_classes = ["Test*"]
+python_functions = ["test_*"]
+addopts = ["-v"]
+
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
